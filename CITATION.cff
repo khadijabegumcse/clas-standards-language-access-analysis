@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "From health equity to health: how the 2025 revision rewrote the National CLAS Standards"
+type: software
+authors:
+  - family-names: Begum
+    given-names: Khadija
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD
+repository-code: "https://github.com/khadijabegumcse/clas-standards-language-access-analysis"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-01
+keywords:
+  - "language access"
+  - "migrant and refugee health"
+  - "CLAS standards"
+  - "access to health care"
+  - "document analysis"
+  - "R"
